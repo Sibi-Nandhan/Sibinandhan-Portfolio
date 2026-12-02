@@ -7,7 +7,7 @@ function Projects() {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/projects')
+    fetch(`${import.meta.env.VITE_API_URL}/api/projects`)
       .then((response) => {
         if (!response.ok) {
           throw new Error('Failed to fetch projects')
